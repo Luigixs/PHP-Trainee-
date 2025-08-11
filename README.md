@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
@@ -59,3 +60,8 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+=======
+# PHP-Trainee-
+PHP and Laragon tutorial for Royalpago application / teacher: Christiano
+<img width="1453" height="801" alt="image" src="https://github.com/user-attachments/assets/0cd9c846-ac7a-426b-ac80-56f145aa97e8" />
+>>>>>>> 9593d72c4d4442cad6060bdc9a5b44abf827427c
